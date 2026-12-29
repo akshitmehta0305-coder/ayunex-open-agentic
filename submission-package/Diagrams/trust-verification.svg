@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+  
+  <defs>
+    <linearGradient id="gMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="bgGlow1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#07090F"/>
+  <rect width="1280" height="720" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="720" fill="url(#bgGlow2)"/>
+  <text x="56" y="64" fill="#F1F5F9" font-size="30" font-weight="700" letter-spacing="-0.8">AI Trust & Verification Pipeline</text>
+  <text x="56" y="94" fill="#94A3B8" font-size="15">Why AYUNEX never blindly generates answers — Plans · Executes · Verifies · Explains</text>
+  <line x1="56" y1="112" x2="1224" y2="112" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  
+    <g>
+    <rect x="56" y="235" width="210" height="175" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="74" y="269" fill="#F1F5F9" font-size="15" font-weight="700">1. Plan</text>
+    
+    <text x="74" y="293" fill="#94A3B8" font-size="12.5">Decompose goal into</text><text x="74" y="311" fill="#94A3B8" font-size="12.5">explicit steps & deps</text><text x="74" y="329" fill="#94A3B8" font-size="12.5">Assign least-privilege</text><text x="74" y="347" fill="#94A3B8" font-size="12.5">specialist agent roles</text>
+  </g>
+    <g>
+    <rect x="306" y="235" width="210" height="175" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="324" y="269" fill="#F1F5F9" font-size="15" font-weight="700">2. Execute</text>
+    
+    <text x="324" y="293" fill="#94A3B8" font-size="12.5">Run real tools & APIs</text><text x="324" y="311" fill="#94A3B8" font-size="12.5">Record latency + OK</text><text x="324" y="329" fill="#94A3B8" font-size="12.5">Strip sly_data across</text><text x="324" y="347" fill="#94A3B8" font-size="12.5">cross-agent bus</text>
+  </g>
+    <g>
+    <rect x="556" y="235" width="210" height="175" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+    <text x="574" y="269" fill="#F1F5F9" font-size="15" font-weight="700">3. Verify</text>
+    
+    <text x="574" y="293" fill="#94A3B8" font-size="12.5">Check citations exist</text><text x="574" y="311" fill="#94A3B8" font-size="12.5">Scan DLP secret leaks</text><text x="574" y="329" fill="#94A3B8" font-size="12.5">Flag fabricated claims</text><text x="574" y="347" fill="#94A3B8" font-size="12.5">Score confidence 5–99%</text>
+  </g>
+    <g>
+    <rect x="806" y="235" width="210" height="175" rx="14" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="824" y="269" fill="#F1F5F9" font-size="15" font-weight="700">4. Explain</text>
+    
+    <text x="824" y="293" fill="#94A3B8" font-size="12.5">Expandable panel:</text><text x="824" y="311" fill="#94A3B8" font-size="12.5">Why this answer?</text><text x="824" y="329" fill="#94A3B8" font-size="12.5">Badge: VERIFIED /</text><text x="824" y="347" fill="#94A3B8" font-size="12.5">PARTIAL / CAUTION</text>
+  </g>
+    <g>
+    <rect x="1056" y="235" width="168" height="175" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+    <text x="1074" y="269" fill="#F1F5F9" font-size="15" font-weight="700">5. Prove</text>
+    
+    <text x="1074" y="293" fill="#94A3B8" font-size="12.5">SHA-256 hash</text><text x="1074" y="311" fill="#94A3B8" font-size="12.5">linked to prev</text><text x="1074" y="329" fill="#94A3B8" font-size="12.5">receipt hash</text><text x="1074" y="347" fill="#94A3B8" font-size="12.5">Tamper-evident</text>
+  </g>
+    <line x1="266" y1="322" x2="300" y2="322" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="516" y1="322" x2="550" y2="322" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="766" y1="322" x2="800" y2="322" stroke="#34D399" stroke-width="2" marker-end="url(#arrTeal)"/>
+    <line x1="1016" y1="322" x2="1050" y2="322" stroke="#FBBF24" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="56" y="475" width="1168" height="120" rx="14" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.35)"/>
+    <text x="90" y="518" fill="#34D399" font-size="14" font-weight="700">Live Receipt Chain Formula:</text>
+    <text x="90" y="550" fill="#E2E8F0" font-size="15" font-family="ui-monospace, Consolas, monospace">chainHash = SHA256({ id, prevHash, runId, agentId, tool, effect, authorized, ok, elapsedMs, summary, at })[0..24]</text>
+    <text x="90" y="576" fill="#94A3B8" font-size="12.5">One click on "Verify SHA-256 Chain" recomputes every hash client-side from GENESIS to the latest receipt.</text>
+    
+  <text x="1224" y="696" text-anchor="end" fill="#64748B" font-size="12">AYUNEX Open Agentic Cloud OS · ayunex-open-agentic.vercel.app</text>
+</svg>

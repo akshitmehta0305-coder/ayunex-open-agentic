@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+  
+  <defs>
+    <linearGradient id="gMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="bgGlow1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#07090F"/>
+  <rect width="1280" height="720" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="720" fill="url(#bgGlow2)"/>
+  <text x="56" y="64" fill="#F1F5F9" font-size="30" font-weight="700" letter-spacing="-0.8">AYUNEX System Architecture</text>
+  <text x="56" y="94" fill="#94A3B8" font-size="15">Zero-install Cloud OS with optional authenticated AYUNEX Local Intelligence Bridge</text>
+  <line x1="56" y1="112" x2="1224" y2="112" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  
+    <g>
+    <rect x="56" y="148" width="360" height="480" rx="14" fill="#0D1322" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="74" y="182" fill="#F1F5F9" font-size="15" font-weight="700">1. Browser OS Layer</text>
+    <rect x="332" y="158" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="368" y="172" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">DEFAULT</text>
+    <text x="74" y="206" fill="#94A3B8" font-size="12.5">React 18 + TypeScript + Vite 6 PWA</text><text x="74" y="224" fill="#94A3B8" font-size="12.5">Offline Service Worker + IndexedDB</text><text x="74" y="242" fill="#94A3B8" font-size="12.5"></text><text x="74" y="260" fill="#94A3B8" font-size="12.5">• Left Rail: Navigation & Runtime Modes</text><text x="74" y="278" fill="#94A3B8" font-size="12.5">• Center: AI Workspace, Vision/OCR, Voice</text><text x="74" y="296" fill="#94A3B8" font-size="12.5">• Right Rail: Live Agent Brain & Receipts</text><text x="74" y="314" fill="#94A3B8" font-size="12.5"></text><text x="74" y="332" fill="#94A3B8" font-size="12.5">Client-Side Engines (Zero Install):</text><text x="74" y="350" fill="#94A3B8" font-size="12.5">• 11-Agent DAG Orchestrator</text><text x="74" y="368" fill="#94A3B8" font-size="12.5">• Lazy WASM OCR (tesseract.js v7)</text><text x="74" y="386" fill="#94A3B8" font-size="12.5">• Web Speech STT/TTS (EN/HI/Hinglish)</text><text x="74" y="404" fill="#94A3B8" font-size="12.5">• DOCX / XLSX / PDF / CSV Parsers</text><text x="74" y="422" fill="#94A3B8" font-size="12.5">• Isolated Blob Web Worker Plugins</text><text x="74" y="440" fill="#94A3B8" font-size="12.5">• PBKDF2 (120k) + AES-256-GCM Vault</text>
+  </g>
+    <g>
+    <rect x="460" y="148" width="360" height="265" rx="14" fill="#0D1322" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="478" y="182" fill="#F1F5F9" font-size="15" font-weight="700">2. Vercel Serverless APIs</text>
+    <rect x="736" y="158" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="772" y="172" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">CLOUD</text>
+    <text x="478" y="206" fill="#94A3B8" font-size="12.5">10 / 12 Hobby Functions (HTTPS, CORS=*)</text><text x="478" y="224" fill="#94A3B8" font-size="12.5"></text><text x="478" y="242" fill="#94A3B8" font-size="12.5">• /api/health — readiness probe</text><text x="478" y="260" fill="#94A3B8" font-size="12.5">• /api/chat — SSE Fast → Powerful router</text><text x="478" y="278" fill="#94A3B8" font-size="12.5">• /api/search — Wikipedia + News RSS</text><text x="478" y="296" fill="#94A3B8" font-size="12.5">• /api/browse — SSRF-guarded fetch</text><text x="478" y="314" fill="#94A3B8" font-size="12.5">• /api/workflow — Search → Browse → Verify</text><text x="478" y="332" fill="#94A3B8" font-size="12.5">• /api/jobs & /api/cron — 24/7 jobs</text><text x="478" y="350" fill="#94A3B8" font-size="12.5">• /api/stt — Whisper STT proxy</text><text x="478" y="368" fill="#94A3B8" font-size="12.5">• /api/auth & /api/billing — JWT/CSRF</text>
+  </g>
+    <g>
+    <rect x="460" y="442" width="360" height="186" rx="14" fill="#0D1322" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="478" y="476" fill="#F1F5F9" font-size="15" font-weight="700">3. Data & Open Agentic Web</text>
+    <rect x="736" y="452" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="772" y="466" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">OPEN SPEC</text>
+    <text x="478" y="500" fill="#94A3B8" font-size="12.5">• PostgreSQL 16-table schema (db/schema.sql)</text><text x="478" y="518" fill="#94A3B8" font-size="12.5">Strict user_id FK isolation</text><text x="478" y="536" fill="#94A3B8" font-size="12.5">• /.well-known/agent.json (A2A Card)</text><text x="478" y="554" fill="#94A3B8" font-size="12.5">• /agent-manifest.json (17 tools)</text><text x="478" y="572" fill="#94A3B8" font-size="12.5">• /llms.txt & /llms-full.txt</text>
+  </g>
+    <g>
+    <rect x="864" y="148" width="360" height="265" rx="14" fill="#0D1322" stroke="#FBBF24" stroke-width="1.5"/>
+    <text x="882" y="182" fill="#F1F5F9" font-size="15" font-weight="700">4. Multi-Provider AI Router</text>
+    <rect x="1140" y="158" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="1176" y="172" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">ROUTER</text>
+    <text x="882" y="206" fill="#94A3B8" font-size="12.5">BYOK (Tab RAM) + Server Fallback</text><text x="882" y="224" fill="#94A3B8" font-size="12.5"></text><text x="882" y="242" fill="#94A3B8" font-size="12.5">• Groq · Gemini · OpenAI</text><text x="882" y="260" fill="#94A3B8" font-size="12.5">• Anthropic · OpenRouter</text><text x="882" y="278" fill="#94A3B8" font-size="12.5">• Automatic Fast → Powerful routing</text><text x="882" y="296" fill="#94A3B8" font-size="12.5">• Zero vendor lock-in</text>
+  </g>
+    <g>
+    <rect x="864" y="442" width="360" height="186" rx="14" fill="#0D1322" stroke="#34D399" stroke-width="1.5"/>
+    <text x="882" y="476" fill="#F1F5F9" font-size="15" font-weight="700">5. Optional Power Mode</text>
+    <rect x="1140" y="452" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="1176" y="466" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">OPTIONAL</text>
+    <text x="882" y="500" fill="#94A3B8" font-size="12.5">127.0.0.1:47826/mcp · Bearer Auth</text><text x="882" y="518" fill="#94A3B8" font-size="12.5">• Safe allowlist: open_url, open_app</text><text x="882" y="536" fill="#94A3B8" font-size="12.5">• Read-only: disk, net, top_processes</text><text x="882" y="554" fill="#94A3B8" font-size="12.5">• Local Ollama + Whisper ONNX</text><text x="882" y="572" fill="#94A3B8" font-size="12.5">• Never probed unless clicked</text>
+  </g>
+    <line x1="416" y1="280" x2="454" y2="280" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="416" y1="535" x2="454" y2="535" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arrTeal)"/>
+    <line x1="820" y1="280" x2="858" y2="280" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="820" y1="535" x2="858" y2="535" stroke="#34D399" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrTeal)"/>
+    
+  <text x="1224" y="696" text-anchor="end" fill="#64748B" font-size="12">AYUNEX Open Agentic Cloud OS · ayunex-open-agentic.vercel.app</text>
+</svg>

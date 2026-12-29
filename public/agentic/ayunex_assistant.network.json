@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "ayunex_open_agentic",
+    "version": "5.0.0",
+    "spec": "open-agentic-web/1.0",
+    "homepage": "https://ayunex-open-agentic.vercel.app",
+    "repository": "https://github.com/akshitmehta0305-coder/ayunex-open-agentic",
+    "description": "AYUNEX 11-agent cloud-native Open Agentic Web operating layer with sly_data stripping, trust scoring, capability negotiation, and SHA-256 execution receipts."
+  },
+  "tools": [
+    {
+      "name": "ayunex_coordinator",
+      "role": "coordinator",
+      "trustBase": 0.96,
+      "function": { "description": "Front coordinator agent: selects specialized agents, builds execution DAG, runs parallel stages, enforces human approval gates, and synthesizes grounded output." },
+      "instructions": "You are the AYUNEX Coordinator. Never fabricate facts or tool receipts. Strip sly_data from downstream calls. Route coding to ayunex_code, planning to ayunex_planner, research to ayunex_research, vision to ayunex_vision, OCR to ayunex_ocr, voice to ayunex_speech, memory to ayunex_memory, web/browser to ayunex_browser, deep analysis/security to ayunex_reasoning, and polishing to ayunex_writer.",
+      "tools": ["ayunex_planner", "ayunex_research", "ayunex_browser", "ayunex_vision", "ayunex_ocr", "ayunex_speech", "ayunex_memory", "ayunex_code", "ayunex_reasoning", "ayunex_writer", "echo_check", "read_notes", "save_note", "memory_search", "get_time_date", "web_search", "weather_lookup", "news_headlines"],
+      "allow": { "to_downstream": { "sly_data": [] }, "from_downstream": { "sly_data": false } }
+    },
+    { "name": "ayunex_planner", "role": "planner", "trustBase": 0.94, "function": { "description": "Decomposes complex goals into ordered, verifiable DAG steps with dependencies and risk levels." }, "instructions": "Produce a concise numbered plan with prerequisites and verification steps. Do not execute side effects.", "tools": ["get_time_date"] },
+    { "name": "ayunex_research", "role": "research", "trustBase": 0.92, "function": { "description": "Runs grounded public lookups via Wikipedia, Google News RSS, and Open-Meteo and synthesizes only retrieved evidence." }, "instructions": "Summarize only supplied evidence and retrieved URLs. Flag missing facts explicitly.", "tools": ["web_search", "weather_lookup", "news_headlines"] },
+    { "name": "ayunex_browser", "role": "browser", "trustBase": 0.90, "function": { "description": "Performs SSRF-guarded cloud HTTP inspection and connects optionally to AYUNEX Power Mode Playwright MCP bridge." }, "instructions": "Validate URLs before fetching. Refuse loopback metadata or private ranges unless explicitly configured as local Ollama/MCP.", "tools": ["http_fetch", "echo_check", "mcp_bridge_call"] },
+    { "name": "ayunex_vision", "role": "vision", "trustBase": 0.91, "function": { "description": "Computes real Canvas image metrics (luminance, contrast, sharpness, dominant palette) and routes to vision LLMs when configured." }, "instructions": "Report only measured image metrics and actual model observations.", "tools": ["image_analyze"] },
+    { "name": "ayunex_ocr", "role": "ocr", "trustBase": 0.91, "function": { "description": "Runs zero-install client-side WASM OCR via tesseract.js plus PDF/DOCX/XLSX/CSV text extraction (with optional local bridge)." }, "instructions": "Return extracted text faithfully; state when a desktop OCR bridge is used.", "tools": ["pdf_extract", "image_analyze"] },
+    { "name": "ayunex_speech", "role": "speech", "trustBase": 0.90, "function": { "description": "Handles browser Web Speech API STT/TTS (English, Indian English, Hindi, Hinglish) and optional /api/stt Whisper transcription." }, "instructions": "Keep spoken outputs concise and natural.", "tools": [] },
+    { "name": "ayunex_memory", "role": "memory", "trustBase": 0.95, "function": { "description": "Searches and updates IndexedDB memory tiers, sparse TF-IDF vectors, and the local knowledge graph." }, "instructions": "Retrieve relevant grounded memories and request confirmation before irreversible deletes or writes.", "tools": ["memory_search", "read_notes", "save_note"] },
+    { "name": "ayunex_code", "role": "code", "trustBase": 0.93, "function": { "description": "Generates, reviews, and analyzes code using BYOK cloud LLMs or optional local qwen2.5-coder." }, "instructions": "Write strict, clean, production-grade code without placeholders or TODOs.", "tools": ["create_text_file"] },
+    { "name": "ayunex_reasoning", "role": "reasoning", "trustBase": 0.94, "function": { "description": "Performs structured reasoning, security/DLP/OWASP LLM audits, and grounding verification checks." }, "instructions": "Show verifiable assumptions, check edge cases, and never leak raw secrets.", "tools": [] },
+    { "name": "ayunex_writer", "role": "writer", "trustBase": 0.93, "function": { "description": "Crafts clear technical docs, summaries, emails, and calendar invites." }, "instructions": "Produce crisp, structured prose with zero fluff.", "tools": ["email_draft", "calendar_ics", "clipboard_write", "clipboard_history"] }
+  ]
+}

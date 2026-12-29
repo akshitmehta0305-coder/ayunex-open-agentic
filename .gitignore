@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+*.local
+
+# Keep large rendered demo media out of git history (host on YouTube/Devpost)
+submission-package/Video/**/*.mp4
+submission-package/Video/*.mp4
+submission-package/Video/project/audio/
+submission-package/Video/project/qa/
+submission-package/Video/project/overlays/
+submission-package/Presentation/*.pptx
+submission-package/PDF/*.pdf

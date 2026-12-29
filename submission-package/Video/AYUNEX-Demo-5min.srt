@@ -1,0 +1,355 @@
+1
+00:00:00,120 --> 00:00:04,343
+What if an entire AI operating system lived inside a single URL, with zero
+
+2
+00:00:04,343 --> 00:00:08,509
+downloads, zero hidden tracking, and cryptographic proof for every single
+
+3
+00:00:08,509 --> 00:00:08,908
+action?
+
+4
+00:00:09,558 --> 00:00:12,293
+Today's AI experience is broken in three ways.
+
+5
+00:00:12,293 --> 00:00:16,692
+First, chatbots talk instead of executing verifiable multi-step workflows.
+
+6
+00:00:16,692 --> 00:00:21,031
+Second, they hide their reasoning and leak sensitive prompts or API keys.
+
+7
+00:00:21,031 --> 00:00:25,133
+Third, local agent frameworks demand gigabytes of Python, Ollama, and
+
+8
+00:00:25,133 --> 00:00:27,808
+terminal setup that locks out everyday users.
+
+9
+00:00:28,258 --> 00:00:29,907
+Meet AYUNEX Open Agentic OS.
+
+10
+00:00:29,907 --> 00:00:34,322
+A cloud-native, privacy-first operating system that runs immediately in any
+
+11
+00:00:34,322 --> 00:00:35,205
+modern browser.
+
+12
+00:00:35,205 --> 00:00:38,149
+On the left, eleven specialist agents and studios.
+
+13
+00:00:38,149 --> 00:00:40,387
+In the center, your command workspace.
+
+14
+00:00:40,387 --> 00:00:44,802
+On the right, the Live Agent Brain tracking every step, verification badge,
+
+15
+00:00:44,802 --> 00:00:45,509
+and receipt.
+
+16
+00:00:45,509 --> 00:00:49,277
+No login, no software install, and zero localhost calls on boot.
+
+17
+00:00:49,727 --> 00:00:53,068
+Let's run Morning Briefing with zero API keys configured.
+
+18
+00:00:53,068 --> 00:00:56,996
+Watch AYUNEX invoke live time, weather, and news tools against real
+
+19
+00:00:56,996 --> 00:01:01,334
+serverless endpoints, synthesize a grounded briefing, and append a SHA-256
+
+20
+00:01:01,334 --> 00:01:03,092
+receipt right inside the rail.
+
+21
+00:01:03,542 --> 00:01:07,830
+Now let's give AYUNEX an open-ended research goal inside the Browser Agent.
+
+22
+00:01:07,830 --> 00:01:10,518
+Find the best laptops under 70,000 and compare.
+
+23
+00:01:10,518 --> 00:01:14,579
+You can run it interactively, dispatch it as a cloud background job, or
+
+24
+00:01:14,579 --> 00:01:16,465
+schedule it on a 24/7 cloud cron.
+
+25
+00:01:16,915 --> 00:01:20,733
+AYUNEX compiles that goal into a four-wave directed acyclic graph.
+
+26
+00:01:20,733 --> 00:01:23,510
+Wave one establishes context and recalls memory.
+
+27
+00:01:23,510 --> 00:01:27,907
+Wave two fans out parallel research agents across live web and news sources.
+
+28
+00:01:27,907 --> 00:01:30,627
+Wave three runs grounding and DLP verification.
+
+29
+00:01:30,627 --> 00:01:32,767
+Wave four synthesizes the comparison.
+
+30
+00:01:32,767 --> 00:01:36,759
+Hit Replay Live to step through every millisecond, or export the full
+
+31
+00:01:36,759 --> 00:01:37,569
+Timeline JSON.
+
+32
+00:01:38,019 --> 00:01:39,516
+Trust requires transparency.
+
+33
+00:01:39,516 --> 00:01:43,366
+Expanding Why This Answer shows the exact verification badge, confidence
+
+34
+00:01:43,366 --> 00:01:47,323
+score, grounded source links, and the reasoning behind why each specialist
+
+35
+00:01:47,323 --> 00:01:48,981
+agent was assigned to the task.
+
+36
+00:01:49,431 --> 00:01:53,021
+Now let's test the zero-trust security layer live.
+
+37
+00:01:53,021 --> 00:01:56,899
+Paste a prompt injection containing a fake OpenAI key.
+
+38
+00:01:56,899 --> 00:02:02,141
+Before any outbound call happens, the DLP shield flags the injection risk
+
+39
+00:02:02,141 --> 00:02:04,223
+score and redacts the secret.
+
+40
+00:02:04,223 --> 00:02:09,609
+In the Security Center, SSRF protection, strict CSP, Web Crypto AES-256-GCM
+
+41
+00:02:09,609 --> 00:02:14,419
+vault encryption, and approval gates are all active simultaneously.
+
+42
+00:02:14,419 --> 00:02:19,159
+Even better, let's test the SSRF guard against the AWS metadata IP
+
+43
+00:02:19,159 --> 00:02:22,893
+169.254.169.254 — blocked immediately with HTTP 400.
+
+44
+00:02:23,343 --> 00:02:27,900
+Multimodal intelligence runs without forcing file uploads to third-party
+
+45
+00:02:27,900 --> 00:02:28,406
+servers.
+
+46
+00:02:28,406 --> 00:02:32,520
+In Vision and OCR, we drop in an image and click Run Browser OCR.
+
+47
+00:02:32,520 --> 00:02:37,330
+Tesseract runs locally inside WebAssembly, extracting crisp text like AYUNEX
+
+48
+00:02:37,330 --> 00:02:42,013
+OCR TEST right on the client, paired with zero-dependency PDF, DOCX, XLSX,
+
+49
+00:02:42,013 --> 00:02:43,026
+and CSV parsers.
+
+50
+00:02:43,476 --> 00:02:47,638
+Voice Studio enables hands-free workflows right in your browser, with native
+
+51
+00:02:47,638 --> 00:02:50,759
+support for English, Indian English, Hindi, and Hinglish.
+
+52
+00:02:50,759 --> 00:02:54,701
+Users get instant Web Speech recognition, natural spoken replies, and an
+
+53
+00:02:54,701 --> 00:02:57,111
+optional cloud Whisper endpoint when needed.
+
+54
+00:02:57,561 --> 00:02:59,527
+Memory belongs strictly to the user.
+
+55
+00:02:59,527 --> 00:03:03,460
+AYUNEX stores transparent memory cards indexed with sparse TF-IDF cosine
+
+56
+00:03:03,460 --> 00:03:06,573
+vectors and visualized in an interactive knowledge graph.
+
+57
+00:03:06,573 --> 00:03:10,397
+Private Ephemeral Mode keeps everything in tab RAM only, and users can
+
+58
+00:03:10,397 --> 00:03:13,619
+export or permanently delete their vault in a single click.
+
+59
+00:03:14,069 --> 00:03:16,482
+AYUNEX is built for the Open Agentic Web.
+
+60
+00:03:16,482 --> 00:03:20,722
+Open the Marketplace to discover specialist agents, create custom agents
+
+61
+00:03:20,722 --> 00:03:23,665
+with scoped permissions, and share portable cards.
+
+62
+00:03:23,665 --> 00:03:27,315
+Every capability syncs cleanly with dot-well-known agent.json,
+
+63
+00:03:27,315 --> 00:03:30,848
+agent-manifest.json with seventeen live tools, and llms.txt.
+
+64
+00:03:31,298 --> 00:03:35,056
+When power users want native host integration, AYUNEX offers optional
+
+65
+00:03:35,056 --> 00:03:36,091
+Desktop Power Mode.
+
+66
+00:03:36,091 --> 00:03:39,522
+It stays completely disconnected until the user clicks Connect.
+
+67
+00:03:39,522 --> 00:03:43,661
+Type a natural wake command like Hey AYUNEX open YouTube, and a strict human
+
+68
+00:03:43,661 --> 00:03:47,637
+approval modal appears displaying the exact HTTPS target, risk level, and
+
+69
+00:03:47,637 --> 00:03:49,326
+Deny Action focused by default.
+
+70
+00:03:49,326 --> 00:03:53,138
+No shell execution, no hidden background control — just an allowlisted
+
+71
+00:03:53,138 --> 00:03:53,519
+bridge.
+
+72
+00:03:53,969 --> 00:03:58,657
+Behind the scenes, inspect the Agent Graph to view ECDSA P-256 fingerprints,
+
+73
+00:03:58,657 --> 00:04:02,727
+permission scopes, and live trust scores across all eleven agents.
+
+74
+00:04:02,727 --> 00:04:06,612
+Then jump to Execution Timeline and click Verify SHA-256 Chain.
+
+75
+00:04:06,612 --> 00:04:10,807
+Every single event hashes the previous receipt, proving an unbroken,
+
+76
+00:04:10,807 --> 00:04:13,767
+tamper-evident audit trail from start to finish.
+
+77
+00:04:14,217 --> 00:04:16,470
+Here is how the platform fits together.
+
+78
+00:04:16,470 --> 00:04:20,861
+A fast, lazy-loaded React and TypeScript shell connects to Vercel serverless
+
+79
+00:04:20,861 --> 00:04:24,270
+APIs for search, browsing, news, workflows, jobs, and cron.
+
+80
+00:04:24,270 --> 00:04:28,604
+Zero-trust defenses protect every boundary, plugins execute inside isolated
+
+81
+00:04:28,604 --> 00:04:32,648
+Blob Web Workers that statically reject unsafe code like eval, and the
+
+82
+00:04:32,648 --> 00:04:36,577
+optional Desktop Bridge connects over localhost only when explicitly
+
+83
+00:04:36,577 --> 00:04:37,097
+approved.
+
+84
+00:04:37,097 --> 00:04:40,390
+And every screen scales cleanly down to mobile viewports.
+
+85
+00:04:40,840 --> 00:04:45,488
+Sixty-three automated tests passing, zero production vulnerabilities, and
+
+86
+00:04:45,488 --> 00:04:47,080
+live right now on Vercel.
+
+87
+00:04:47,080 --> 00:04:49,436
+AYUNEX doesn't just generate answers.
+
+88
+00:04:49,436 --> 00:04:52,175
+It plans, executes, verifies, and explains.
+
+89
+00:04:52,175 --> 00:04:56,696
+Experience the Open Agentic OS today at ayunex-open-agentic.vercel.app.

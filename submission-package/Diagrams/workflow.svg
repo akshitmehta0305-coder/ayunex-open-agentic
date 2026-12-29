@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+  
+  <defs>
+    <linearGradient id="gMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="bgGlow1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#07090F"/>
+  <rect width="1280" height="720" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="720" fill="url(#bgGlow2)"/>
+  <text x="56" y="64" fill="#F1F5F9" font-size="30" font-weight="700" letter-spacing="-0.8">Cloud Workflows & 24/7 Scheduler</text>
+  <text x="56" y="94" fill="#94A3B8" font-size="15">Browser-side interval/daily routines + serverless background jobs & Vercel Cron</text>
+  <line x1="56" y1="112" x2="1224" y2="112" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  
+    <g>
+    <rect x="56" y="175" width="270" height="150" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="74" y="209" fill="#F1F5F9" font-size="15" font-weight="700">Trigger Sources</text>
+    
+    <text x="74" y="233" fill="#94A3B8" font-size="12.5">• Manual 'Run Now'</text><text x="74" y="251" fill="#94A3B8" font-size="12.5">• Browser Daily (HH:MM)</text><text x="74" y="269" fill="#94A3B8" font-size="12.5">• Browser Interval (m)</text><text x="74" y="287" fill="#94A3B8" font-size="12.5">• Vercel Cron (0 3 * * *)</text>
+  </g>
+    <g>
+    <rect x="374" y="175" width="270" height="150" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="392" y="209" fill="#F1F5F9" font-size="15" font-weight="700">Cloud Job Engine</text>
+    
+    <text x="392" y="233" fill="#94A3B8" font-size="12.5">POST /api/jobs</text><text x="392" y="251" fill="#94A3B8" font-size="12.5">GET /api/cron (CRON_SECRET)</text><text x="392" y="269" fill="#94A3B8" font-size="12.5">Rate-limited, SSRF-guarded</text><text x="392" y="287" fill="#94A3B8" font-size="12.5">DLP-clean outputs</text>
+  </g>
+    <g>
+    <rect x="692" y="175" width="270" height="150" rx="14" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="710" y="209" fill="#F1F5F9" font-size="15" font-weight="700">Allowlisted Steps</text>
+    
+    <text x="710" y="233" fill="#94A3B8" font-size="12.5">get_time_date · weather</text><text x="710" y="251" fill="#94A3B8" font-size="12.5">news_headlines (5m LRU)</text><text x="710" y="269" fill="#94A3B8" font-size="12.5">web_search · memory_search</text><text x="710" y="287" fill="#94A3B8" font-size="12.5">http_fetch (HTTPS only)</text>
+  </g>
+    <g>
+    <rect x="1010" y="175" width="214" height="150" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+    <text x="1028" y="209" fill="#F1F5F9" font-size="15" font-weight="700">Outcomes</text>
+    
+    <text x="1028" y="233" fill="#94A3B8" font-size="12.5">SHA-256 receipt</text><text x="1028" y="251" fill="#94A3B8" font-size="12.5">In-app alert badge</text><text x="1028" y="269" fill="#94A3B8" font-size="12.5">Browser Notification</text><text x="1028" y="287" fill="#94A3B8" font-size="12.5">Run history log</text>
+  </g>
+    <line x1="326" y1="250" x2="368" y2="250" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="644" y1="250" x2="686" y2="250" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="962" y1="250" x2="1004" y2="250" stroke="#34D399" stroke-width="2" marker-end="url(#arrTeal)"/>
+    <text x="56" y="388" fill="#F1F5F9" font-size="16" font-weight="700">Built-In Production Templates</text>
+    <g>
+    <rect x="56" y="412" width="274" height="130" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="74" y="446" fill="#F1F5F9" font-size="15" font-weight="700">Morning Briefing</text>
+    
+    <text x="74" y="470" fill="#94A3B8" font-size="12.5">Daily 09:00 · Time, City</text><text x="74" y="488" fill="#94A3B8" font-size="12.5">Weather & Top News RSS</text>
+  </g>
+    <g>
+    <rect x="354" y="412" width="274" height="130" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="372" y="446" fill="#F1F5F9" font-size="15" font-weight="700">AI & Tech News Pulse</text>
+    
+    <text x="372" y="470" fill="#94A3B8" font-size="12.5">Every 60m · Live Google</text><text x="372" y="488" fill="#94A3B8" font-size="12.5">News RSS feed (cached)</text>
+  </g>
+    <g>
+    <rect x="652" y="412" width="274" height="130" rx="14" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="670" y="446" fill="#F1F5F9" font-size="15" font-weight="700">Open Agentic Digest</text>
+    
+    <text x="670" y="470" fill="#94A3B8" font-size="12.5">Every 180m · Web search</text><text x="670" y="488" fill="#94A3B8" font-size="12.5">+ local memory check</text>
+  </g>
+    <g>
+    <rect x="950" y="412" width="274" height="130" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+    <text x="968" y="446" fill="#F1F5F9" font-size="15" font-weight="700">Site Health Watch</text>
+    
+    <text x="968" y="470" fill="#94A3B8" font-size="12.5">Every 30m · SSRF-safe</text><text x="968" y="488" fill="#94A3B8" font-size="12.5">HTTPS /api/health probe</text>
+  </g>
+    
+  <text x="1224" y="696" text-anchor="end" fill="#64748B" font-size="12">AYUNEX Open Agentic Cloud OS · ayunex-open-agentic.vercel.app</text>
+</svg>

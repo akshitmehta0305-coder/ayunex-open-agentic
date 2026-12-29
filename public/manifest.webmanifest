@@ -1,0 +1,19 @@
+{
+  "name": "AYUNEX — Open Agentic Cloud OS",
+  "short_name": "AYUNEX",
+  "description": "Cloud-native Agentic AI Operating System with 11 specialized agents, autonomous DAG verification, Browser WASM OCR, voice, encrypted memory, and optional AYUNEX Power Mode.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "orientation": "any",
+  "categories": ["productivity", "developer", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

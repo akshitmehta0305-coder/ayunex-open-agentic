@@ -1,0 +1,13 @@
+node_modules
+dist
+server.mjs
+railway.json
+tests
+docs
+devpost
+submission-package
+desktop-bridge
+.git
+.env
+.env.*
+*.log

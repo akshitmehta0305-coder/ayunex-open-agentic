@@ -1,0 +1,717 @@
+{
+  "name": "AYUNEX Open Agentic OS \u2014 Hackathon Demo Video",
+  "live_url": "https://ayunex-open-agentic.vercel.app",
+  "resolution": "1920x1080",
+  "fps": 60,
+  "voice": "en-US-AndrewNeural",
+  "versions": {
+    "3min": {
+      "version": "3min",
+      "file": "AYUNEX-Demo-3min.mp4",
+      "srt": "AYUNEX-Demo-3min.srt",
+      "duration_sec": 179.438,
+      "duration_label": "2:59",
+      "size_mb": 48.21,
+      "chapters": [
+        {
+          "time": 0.0,
+          "label": "0:00",
+          "title": "Opening",
+          "id": "01_opening"
+        },
+        {
+          "time": 4.59,
+          "label": "0:05",
+          "title": "The Problem",
+          "id": "02_problem"
+        },
+        {
+          "time": 14.57,
+          "label": "0:15",
+          "title": "AYUNEX Introduction",
+          "id": "03_intro"
+        },
+        {
+          "time": 28.37,
+          "label": "0:28",
+          "title": "Morning Briefing",
+          "id": "04_morning_briefing"
+        },
+        {
+          "time": 41.07,
+          "label": "0:41",
+          "title": "Multi-Agent Mission",
+          "id": "05_mission"
+        },
+        {
+          "time": 52.16,
+          "label": "0:52",
+          "title": "Live Mission DAG",
+          "id": "06_dag"
+        },
+        {
+          "time": 66.28,
+          "label": "1:06",
+          "title": "Why This Answer",
+          "id": "07_why_answer"
+        },
+        {
+          "time": 76.3,
+          "label": "1:16",
+          "title": "Security Center",
+          "id": "08_security"
+        },
+        {
+          "time": 93.38,
+          "label": "1:33",
+          "title": "Vision & OCR Demo",
+          "id": "09_ocr"
+        },
+        {
+          "time": 103.83,
+          "label": "1:44",
+          "title": "Voice Studio",
+          "id": "10_voice"
+        },
+        {
+          "time": 113.53,
+          "label": "1:54",
+          "title": "Memory Center",
+          "id": "11_memory"
+        },
+        {
+          "time": 124.78,
+          "label": "2:05",
+          "title": "Agent Marketplace",
+          "id": "12_marketplace"
+        },
+        {
+          "time": 134.69,
+          "label": "2:15",
+          "title": "Desktop Power Mode",
+          "id": "13_power_mode"
+        },
+        {
+          "time": 147.3,
+          "label": "2:27",
+          "title": "Trust Receipts",
+          "id": "14_receipts"
+        },
+        {
+          "time": 157.77,
+          "label": "2:38",
+          "title": "Architecture",
+          "id": "15_architecture"
+        },
+        {
+          "time": 169.81,
+          "label": "2:50",
+          "title": "Closing",
+          "id": "16_closing"
+        }
+      ],
+      "scenes": [
+        {
+          "id": "01_opening",
+          "title": "Opening",
+          "start": 0.0,
+          "duration": 4.593,
+          "vo_file": "audio/3min/01_opening.mp3",
+          "text": "What if an entire AI operating system lived inside a single URL?"
+        },
+        {
+          "id": "02_problem",
+          "title": "The Problem",
+          "start": 4.593,
+          "duration": 9.979,
+          "vo_file": "audio/3min/02_problem.mp3",
+          "text": "Today's AI tools are fragmented chatbots. They guess without running real tools, hide their sources, expose sensitive data, and force you to install heavy local runtimes just to get work done."
+        },
+        {
+          "id": "03_intro",
+          "title": "AYUNEX Introduction",
+          "start": 14.572,
+          "duration": 13.802,
+          "vo_file": "audio/3min/03_intro.mp3",
+          "text": "Meet AYUNEX Open Agentic OS. A zero-install, cloud-native AI operating system. Eleven specialist agents on the left, your workspace in the center, and the Live Agent Brain on the right. No login, no download, and zero localhost required."
+        },
+        {
+          "id": "04_morning_briefing",
+          "title": "Morning Briefing",
+          "start": 28.374,
+          "duration": 12.696,
+          "vo_file": "audio/3min/04_morning_briefing.mp3",
+          "text": "Start with a live Morning Briefing. Even with zero API keys configured, AYUNEX executes real time, weather, and news tools directly against live endpoints, verifies every result, and streams cryptographic receipts in real time."
+        },
+        {
+          "id": "05_mission",
+          "title": "Multi-Agent Mission",
+          "start": 41.07,
+          "duration": 11.086,
+          "vo_file": "audio/3min/05_mission.mp3",
+          "text": "Now let's launch an autonomous mission inside the Browser Agent. Give it a real goal: find the best laptops under 70,000 and compare. AYUNEX plans, delegates, and executes across specialist agents automatically."
+        },
+        {
+          "id": "06_dag",
+          "title": "Live Mission DAG",
+          "start": 52.156,
+          "duration": 14.121,
+          "vo_file": "audio/3min/06_dag.mp3",
+          "text": "Watch the goal decompose into a four-wave execution DAG. Wave one gathers context and memory. Wave two runs parallel research agents. Wave three verifies grounding. Wave four synthesizes the answer. You can replay it live or export the full timeline JSON."
+        },
+        {
+          "id": "07_why_answer",
+          "title": "Why This Answer",
+          "start": 66.277,
+          "duration": 10.024,
+          "vo_file": "audio/3min/07_why_answer.mp3",
+          "text": "AYUNEX never asks for blind trust. Open Why This Answer to inspect the verification badge, exact confidence score, grounded sources, and step-by-step reasoning explaining why every agent ran."
+        },
+        {
+          "id": "08_security",
+          "title": "Security Center",
+          "start": 76.301,
+          "duration": 17.077,
+          "vo_file": "audio/3min/08_security.mp3",
+          "text": "Security is enforced at runtime. Paste a prompt containing a leaked API key and an injection attempt, and AYUNEX redacts the secret and flags the risk score before any outbound call. Inside the Security Center, SSRF defense, strict CSP, and AES-256-GCM vault encryption are always live."
+        },
+        {
+          "id": "09_ocr",
+          "title": "Vision & OCR Demo",
+          "start": 93.378,
+          "duration": 10.448,
+          "vo_file": "audio/3min/09_ocr.mp3",
+          "text": "In Vision and OCR, upload any image or screenshot. Text extraction runs locally in your browser using WebAssembly, pulling out crisp text like AYUNEX OCR TEST without your image ever leaving the device."
+        },
+        {
+          "id": "10_voice",
+          "title": "Voice Studio",
+          "start": 103.826,
+          "duration": 9.705,
+          "vo_file": "audio/3min/10_voice.mp3",
+          "text": "Voice Studio brings hands-free control right inside the browser, supporting English, Indian English, Hindi, and Hinglish, paired with cloud speech transcription and natural spoken playback."
+        },
+        {
+          "id": "11_memory",
+          "title": "Memory Center",
+          "start": 113.531,
+          "duration": 11.254,
+          "vo_file": "audio/3min/11_memory.mp3",
+          "text": "Memory is user-controlled and transparent. AYUNEX stores structured memories with TF-IDF semantic search and an interactive knowledge graph. Turn memory off anytime, export your data, or wipe everything in one click."
+        },
+        {
+          "id": "12_marketplace",
+          "title": "Agent Marketplace",
+          "start": 124.785,
+          "duration": 9.9,
+          "vo_file": "audio/3min/12_marketplace.mp3",
+          "text": "The Agent Marketplace turns AYUNEX into an open ecosystem. Discover specialist agents, build and share custom agents, and connect interoperable tools through our Open Agentic Web manifest."
+        },
+        {
+          "id": "13_power_mode",
+          "title": "Desktop Power Mode",
+          "start": 134.685,
+          "duration": 12.617,
+          "vo_file": "audio/3min/13_power_mode.mp3",
+          "text": "Need host-level actions? Connect optional Desktop Power Mode. Say, Hey AYUNEX open YouTube, and a human approval modal pops up with the exact target, risk level, and Deny Action focused by default. Never hidden, never automatic."
+        },
+        {
+          "id": "14_receipts",
+          "title": "Trust Receipts",
+          "start": 147.302,
+          "duration": 10.466,
+          "vo_file": "audio/3min/14_receipts.mp3",
+          "text": "Every action creates a tamper-evident SHA-256 receipt linked to the previous hash. Open Execution Timeline and verify the chain. One click confirms cryptographic integrity from start to finish."
+        },
+        {
+          "id": "15_architecture",
+          "title": "Architecture",
+          "start": 157.768,
+          "duration": 12.041,
+          "vo_file": "audio/3min/15_architecture.mp3",
+          "text": "Under the hood: a lightweight React and TypeScript shell backed by serverless APIs, zero-trust SSRF and DLP guards, Web Crypto encryption, isolated Web Worker plugins, and an optional localhost-only Desktop Bridge."
+        },
+        {
+          "id": "16_closing",
+          "title": "Closing",
+          "start": 169.809,
+          "duration": 9.629,
+          "vo_file": "audio/3min/16_closing.mp3",
+          "text": "AYUNEX doesn't just generate answers. It plans, executes, verifies, and explains. Try it live right now at ayunex-open-agentic.vercel.app."
+        }
+      ]
+    },
+    "2min": {
+      "version": "2min",
+      "file": "AYUNEX-Demo-2min.mp4",
+      "srt": "AYUNEX-Demo-2min.srt",
+      "duration_sec": 118.433,
+      "duration_label": "1:58",
+      "size_mb": 34.91,
+      "chapters": [
+        {
+          "time": 0.0,
+          "label": "0:00",
+          "title": "Opening",
+          "id": "01_opening"
+        },
+        {
+          "time": 4.97,
+          "label": "0:05",
+          "title": "The Problem",
+          "id": "02_problem"
+        },
+        {
+          "time": 12.32,
+          "label": "0:12",
+          "title": "AYUNEX Introduction",
+          "id": "03_intro"
+        },
+        {
+          "time": 21.25,
+          "label": "0:21",
+          "title": "Morning Briefing",
+          "id": "04_morning_briefing"
+        },
+        {
+          "time": 30.12,
+          "label": "0:30",
+          "title": "Multi-Agent Mission",
+          "id": "05_mission"
+        },
+        {
+          "time": 36.83,
+          "label": "0:37",
+          "title": "Live Mission DAG",
+          "id": "06_dag"
+        },
+        {
+          "time": 46.99,
+          "label": "0:47",
+          "title": "Why This Answer",
+          "id": "07_why_answer"
+        },
+        {
+          "time": 53.7,
+          "label": "0:54",
+          "title": "Security Center",
+          "id": "08_security"
+        },
+        {
+          "time": 65.42,
+          "label": "1:05",
+          "title": "Vision & OCR Demo",
+          "id": "09_ocr"
+        },
+        {
+          "time": 71.65,
+          "label": "1:12",
+          "title": "Voice Studio",
+          "id": "10_voice"
+        },
+        {
+          "time": 78.71,
+          "label": "1:19",
+          "title": "Memory Center",
+          "id": "11_memory"
+        },
+        {
+          "time": 85.25,
+          "label": "1:25",
+          "title": "Agent Marketplace",
+          "id": "12_marketplace"
+        },
+        {
+          "time": 91.35,
+          "label": "1:31",
+          "title": "Desktop Power Mode",
+          "id": "13_power_mode"
+        },
+        {
+          "time": 97.35,
+          "label": "1:37",
+          "title": "Trust Receipts",
+          "id": "14_receipts"
+        },
+        {
+          "time": 104.29,
+          "label": "1:44",
+          "title": "Architecture",
+          "id": "15_architecture"
+        },
+        {
+          "time": 111.94,
+          "label": "1:52",
+          "title": "Closing",
+          "id": "16_closing"
+        }
+      ],
+      "scenes": [
+        {
+          "id": "01_opening",
+          "title": "Opening",
+          "start": 0.0,
+          "duration": 4.969,
+          "vo_file": "audio/2min/01_opening.mp3",
+          "text": "An entire AI operating system inside a single link."
+        },
+        {
+          "id": "02_problem",
+          "title": "The Problem",
+          "start": 4.969,
+          "duration": 7.354,
+          "vo_file": "audio/2min/02_problem.mp3",
+          "text": "Most AI tools are passive chatbots that guess, hide sources, and demand heavy local installs."
+        },
+        {
+          "id": "03_intro",
+          "title": "AYUNEX Introduction",
+          "start": 12.323,
+          "duration": 8.926,
+          "vo_file": "audio/2min/03_intro.mp3",
+          "text": "Meet AYUNEX. Eleven autonomous agents, zero install, zero login, and a Live Agent Brain watching every step."
+        },
+        {
+          "id": "04_morning_briefing",
+          "title": "Morning Briefing",
+          "start": 21.249,
+          "duration": 8.868,
+          "vo_file": "audio/2min/04_morning_briefing.mp3",
+          "text": "Run Morning Briefing with zero API keys. Real time, weather, and news tools execute live with verified receipts."
+        },
+        {
+          "id": "05_mission",
+          "title": "Multi-Agent Mission",
+          "start": 30.117,
+          "duration": 6.715,
+          "vo_file": "audio/2min/05_mission.mp3",
+          "text": "In Browser Agent, type one goal: find the best laptops under 70,000 and compare."
+        },
+        {
+          "id": "06_dag",
+          "title": "Live Mission DAG",
+          "start": 36.832,
+          "duration": 10.154,
+          "vo_file": "audio/2min/06_dag.mp3",
+          "text": "Watch four parallel waves decompose, research, verify, and synthesize, complete with Replay Live and Timeline JSON export."
+        },
+        {
+          "id": "07_why_answer",
+          "title": "Why This Answer",
+          "start": 46.986,
+          "duration": 6.715,
+          "vo_file": "audio/2min/07_why_answer.mp3",
+          "text": "Expand Why This Answer to inspect confidence scores, grounded sources, and agent reasoning."
+        },
+        {
+          "id": "08_security",
+          "title": "Security Center",
+          "start": 53.701,
+          "duration": 11.719,
+          "vo_file": "audio/2min/08_security.mp3",
+          "text": "Paste a leaked API key and our DLP shield redacts it instantly. SSRF defense, CSP, and AES-256-GCM vaults run live."
+        },
+        {
+          "id": "09_ocr",
+          "title": "Vision & OCR Demo",
+          "start": 65.42,
+          "duration": 6.226,
+          "vo_file": "audio/2min/09_ocr.mp3",
+          "text": "Vision and OCR runs locally via WebAssembly so images never leave your browser."
+        },
+        {
+          "id": "10_voice",
+          "title": "Voice Studio",
+          "start": 71.646,
+          "duration": 7.062,
+          "vo_file": "audio/2min/10_voice.mp3",
+          "text": "Voice Studio supports English, Indian English, Hindi, and Hinglish natively in the browser."
+        },
+        {
+          "id": "11_memory",
+          "title": "Memory Center",
+          "start": 78.708,
+          "duration": 6.542,
+          "vo_file": "audio/2min/11_memory.mp3",
+          "text": "Memory includes semantic search, a knowledge graph, and instant export or wipe controls."
+        },
+        {
+          "id": "12_marketplace",
+          "title": "Agent Marketplace",
+          "start": 85.25,
+          "duration": 6.103,
+          "vo_file": "audio/2min/12_marketplace.mp3",
+          "text": "Discover, build, and share agents synced with the Open Agentic Web manifest."
+        },
+        {
+          "id": "13_power_mode",
+          "title": "Desktop Power Mode",
+          "start": 91.353,
+          "duration": 6.001,
+          "vo_file": "audio/2min/13_power_mode.mp3",
+          "text": "Optional Power Mode handles safe desktop actions with strict human approval gates."
+        },
+        {
+          "id": "14_receipts",
+          "title": "Trust Receipts",
+          "start": 97.354,
+          "duration": 6.94,
+          "vo_file": "audio/2min/14_receipts.mp3",
+          "text": "Every action logs a tamper-evident SHA-256 hash chain you can verify in one click."
+        },
+        {
+          "id": "15_architecture",
+          "title": "Architecture",
+          "start": 104.294,
+          "duration": 7.644,
+          "vo_file": "audio/2min/15_architecture.mp3",
+          "text": "Cloud-first React shell, serverless APIs, isolated plugin workers, and an optional local bridge."
+        },
+        {
+          "id": "16_closing",
+          "title": "Closing",
+          "start": 111.938,
+          "duration": 6.495,
+          "vo_file": "audio/2min/16_closing.mp3",
+          "text": "Try AYUNEX live at ayunex-open-agentic.vercel.app."
+        }
+      ]
+    },
+    "5min": {
+      "version": "5min",
+      "file": "AYUNEX-Demo-5min.mp4",
+      "srt": "AYUNEX-Demo-5min.srt",
+      "duration_sec": 297.696,
+      "duration_label": "4:58",
+      "size_mb": 67.62,
+      "chapters": [
+        {
+          "time": 0.0,
+          "label": "0:00",
+          "title": "Opening",
+          "id": "01_opening"
+        },
+        {
+          "time": 9.41,
+          "label": "0:09",
+          "title": "The Problem",
+          "id": "02_problem"
+        },
+        {
+          "time": 28.11,
+          "label": "0:28",
+          "title": "AYUNEX Introduction",
+          "id": "03_intro"
+        },
+        {
+          "time": 49.58,
+          "label": "0:50",
+          "title": "Morning Briefing",
+          "id": "04_morning_briefing"
+        },
+        {
+          "time": 63.39,
+          "label": "1:03",
+          "title": "Multi-Agent Mission",
+          "id": "05_mission"
+        },
+        {
+          "time": 76.77,
+          "label": "1:17",
+          "title": "Live Mission DAG",
+          "id": "06_dag"
+        },
+        {
+          "time": 97.87,
+          "label": "1:38",
+          "title": "Why This Answer",
+          "id": "07_why_answer"
+        },
+        {
+          "time": 109.28,
+          "label": "1:49",
+          "title": "Security Center",
+          "id": "08_security"
+        },
+        {
+          "time": 143.19,
+          "label": "2:23",
+          "title": "Vision & OCR Demo",
+          "id": "09_ocr"
+        },
+        {
+          "time": 163.33,
+          "label": "2:43",
+          "title": "Voice Studio",
+          "id": "10_voice"
+        },
+        {
+          "time": 177.41,
+          "label": "2:57",
+          "title": "Memory Center",
+          "id": "11_memory"
+        },
+        {
+          "time": 193.92,
+          "label": "3:14",
+          "title": "Agent Marketplace",
+          "id": "12_marketplace"
+        },
+        {
+          "time": 211.15,
+          "label": "3:31",
+          "title": "Desktop Power Mode",
+          "id": "13_power_mode"
+        },
+        {
+          "time": 233.82,
+          "label": "3:54",
+          "title": "Trust Receipts",
+          "id": "14_receipts"
+        },
+        {
+          "time": 254.07,
+          "label": "4:14",
+          "title": "Architecture",
+          "id": "15_architecture"
+        },
+        {
+          "time": 280.69,
+          "label": "4:41",
+          "title": "Closing",
+          "id": "16_closing"
+        }
+      ],
+      "scenes": [
+        {
+          "id": "01_opening",
+          "title": "Opening",
+          "start": 0.0,
+          "duration": 9.408,
+          "vo_file": "audio/5min/01_opening.mp3",
+          "text": "What if an entire AI operating system lived inside a single URL, with zero downloads, zero hidden tracking, and cryptographic proof for every single action?"
+        },
+        {
+          "id": "02_problem",
+          "title": "The Problem",
+          "start": 9.408,
+          "duration": 18.7,
+          "vo_file": "audio/5min/02_problem.mp3",
+          "text": "Today's AI experience is broken in three ways. First, chatbots talk instead of executing verifiable multi-step workflows. Second, they hide their reasoning and leak sensitive prompts or API keys. Third, local agent frameworks demand gigabytes of Python, Ollama, and terminal setup that locks out everyday users."
+        },
+        {
+          "id": "03_intro",
+          "title": "AYUNEX Introduction",
+          "start": 28.108,
+          "duration": 21.469,
+          "vo_file": "audio/5min/03_intro.mp3",
+          "text": "Meet AYUNEX Open Agentic OS. A cloud-native, privacy-first operating system that runs immediately in any modern browser. On the left, eleven specialist agents and studios. In the center, your command workspace. On the right, the Live Agent Brain tracking every step, verification badge, and receipt. No login, no software install, and zero localhost calls on boot."
+        },
+        {
+          "id": "04_morning_briefing",
+          "title": "Morning Briefing",
+          "start": 49.577,
+          "duration": 13.815,
+          "vo_file": "audio/5min/04_morning_briefing.mp3",
+          "text": "Let's run Morning Briefing with zero API keys configured. Watch AYUNEX invoke live time, weather, and news tools against real serverless endpoints, synthesize a grounded briefing, and append a SHA-256 receipt right inside the rail."
+        },
+        {
+          "id": "05_mission",
+          "title": "Multi-Agent Mission",
+          "start": 63.392,
+          "duration": 13.373,
+          "vo_file": "audio/5min/05_mission.mp3",
+          "text": "Now let's give AYUNEX an open-ended research goal inside the Browser Agent. Find the best laptops under 70,000 and compare. You can run it interactively, dispatch it as a cloud background job, or schedule it on a 24/7 cloud cron."
+        },
+        {
+          "id": "06_dag",
+          "title": "Live Mission DAG",
+          "start": 76.765,
+          "duration": 21.104,
+          "vo_file": "audio/5min/06_dag.mp3",
+          "text": "AYUNEX compiles that goal into a four-wave directed acyclic graph. Wave one establishes context and recalls memory. Wave two fans out parallel research agents across live web and news sources. Wave three runs grounding and DLP verification. Wave four synthesizes the comparison. Hit Replay Live to step through every millisecond, or export the full Timeline JSON."
+        },
+        {
+          "id": "07_why_answer",
+          "title": "Why This Answer",
+          "start": 97.869,
+          "duration": 11.412,
+          "vo_file": "audio/5min/07_why_answer.mp3",
+          "text": "Trust requires transparency. Expanding Why This Answer shows the exact verification badge, confidence score, grounded source links, and the reasoning behind why each specialist agent was assigned to the task."
+        },
+        {
+          "id": "08_security",
+          "title": "Security Center",
+          "start": 109.281,
+          "duration": 33.912,
+          "vo_file": "audio/5min/08_security.mp3",
+          "text": "Now let's test the zero-trust security layer live. Paste a prompt injection containing a fake OpenAI key. Before any outbound call happens, the DLP shield flags the injection risk score and redacts the secret. In the Security Center, SSRF protection, strict CSP, Web Crypto AES-256-GCM vault encryption, and approval gates are all active simultaneously. Even better, let's test the SSRF guard against the AWS metadata IP 169.254.169.254 \u2014 blocked immediately with HTTP 400."
+        },
+        {
+          "id": "09_ocr",
+          "title": "Vision & OCR Demo",
+          "start": 143.193,
+          "duration": 20.133,
+          "vo_file": "audio/5min/09_ocr.mp3",
+          "text": "Multimodal intelligence runs without forcing file uploads to third-party servers. In Vision and OCR, we drop in an image and click Run Browser OCR. Tesseract runs locally inside WebAssembly, extracting crisp text like AYUNEX OCR TEST right on the client, paired with zero-dependency PDF, DOCX, XLSX, and CSV parsers."
+        },
+        {
+          "id": "10_voice",
+          "title": "Voice Studio",
+          "start": 163.326,
+          "duration": 14.085,
+          "vo_file": "audio/5min/10_voice.mp3",
+          "text": "Voice Studio enables hands-free workflows right in your browser, with native support for English, Indian English, Hindi, and Hinglish. Users get instant Web Speech recognition, natural spoken replies, and an optional cloud Whisper endpoint when needed."
+        },
+        {
+          "id": "11_memory",
+          "title": "Memory Center",
+          "start": 177.411,
+          "duration": 16.508,
+          "vo_file": "audio/5min/11_memory.mp3",
+          "text": "Memory belongs strictly to the user. AYUNEX stores transparent memory cards indexed with sparse TF-IDF cosine vectors and visualized in an interactive knowledge graph. Private Ephemeral Mode keeps everything in tab RAM only, and users can export or permanently delete their vault in a single click."
+        },
+        {
+          "id": "12_marketplace",
+          "title": "Agent Marketplace",
+          "start": 193.919,
+          "duration": 17.229,
+          "vo_file": "audio/5min/12_marketplace.mp3",
+          "text": "AYUNEX is built for the Open Agentic Web. Open the Marketplace to discover specialist agents, create custom agents with scoped permissions, and share portable cards. Every capability syncs cleanly with dot-well-known agent.json, agent-manifest.json with seventeen live tools, and llms.txt."
+        },
+        {
+          "id": "13_power_mode",
+          "title": "Desktop Power Mode",
+          "start": 211.148,
+          "duration": 22.671,
+          "vo_file": "audio/5min/13_power_mode.mp3",
+          "text": "When power users want native host integration, AYUNEX offers optional Desktop Power Mode. It stays completely disconnected until the user clicks Connect. Type a natural wake command like Hey AYUNEX open YouTube, and a strict human approval modal appears displaying the exact HTTPS target, risk level, and Deny Action focused by default. No shell execution, no hidden background control \u2014 just an allowlisted bridge."
+        },
+        {
+          "id": "14_receipts",
+          "title": "Trust Receipts",
+          "start": 233.819,
+          "duration": 20.248,
+          "vo_file": "audio/5min/14_receipts.mp3",
+          "text": "Behind the scenes, inspect the Agent Graph to view ECDSA P-256 fingerprints, permission scopes, and live trust scores across all eleven agents. Then jump to Execution Timeline and click Verify SHA-256 Chain. Every single event hashes the previous receipt, proving an unbroken, tamper-evident audit trail from start to finish."
+        },
+        {
+          "id": "15_architecture",
+          "title": "Architecture",
+          "start": 254.067,
+          "duration": 26.623,
+          "vo_file": "audio/5min/15_architecture.mp3",
+          "text": "Here is how the platform fits together. A fast, lazy-loaded React and TypeScript shell connects to Vercel serverless APIs for search, browsing, news, workflows, jobs, and cron. Zero-trust defenses protect every boundary, plugins execute inside isolated Blob Web Workers that statically reject unsafe code like eval, and the optional Desktop Bridge connects over localhost only when explicitly approved. And every screen scales cleanly down to mobile viewports."
+        },
+        {
+          "id": "16_closing",
+          "title": "Closing",
+          "start": 280.69,
+          "duration": 17.006,
+          "vo_file": "audio/5min/16_closing.mp3",
+          "text": "Sixty-three automated tests passing, zero production vulnerabilities, and live right now on Vercel. AYUNEX doesn't just generate answers. It plans, executes, verifies, and explains. Experience the Open Agentic OS today at ayunex-open-agentic.vercel.app."
+        }
+      ]
+    }
+  }
+}

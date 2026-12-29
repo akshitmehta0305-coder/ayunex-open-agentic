@@ -1,0 +1,41 @@
+# AYUNEX — Complete Context for AI Agents & Crawlers
+
+Live URL: https://ayunex-open-agentic.vercel.app  
+Repository: https://github.com/akshitmehta0305-coder/ayunex-open-agentic  
+License: MIT
+
+## Overview
+AYUNEX is an open agentic web operating layer where AI agents can discover, collaborate, execute workflows, and provide verifiable trust. It conforms to the `open-agentic-web/1.0` specification, runs zero-install in any modern desktop or mobile browser, and optionally connects to the **AYUNEX Local Intelligence Bridge** (**AYUNEX Power Mode**, `http://127.0.0.1:47826/mcp`) for allowlisted host actions and offline runtimes (Ollama, Whisper-tiny, Playwright).
+
+## 11 Specialized Agents
+1. `ayunex_coordinator` — Intent routing, parallel DAG planning, retries, approval gates, grounded synthesis.
+2. `ayunex_planner` — Ordered multi-step decomposition with dependency tracking and risk notes.
+3. `ayunex_research` — Live Wikipedia, Google News RSS, and Open-Meteo lookups with grounded citations.
+4. `ayunex_browser` — SSRF-guarded HTTP inspection & optional Playwright MCP bridge.
+5. `ayunex_vision` — Client-side Canvas image metrics (luminance, contrast, sharpness, dominant palette) & vision LLM routing.
+6. `ayunex_ocr` — Zero-install client-side WASM OCR (`tesseract.js`) plus PDF/DOCX/XLSX/CSV text extraction.
+7. `ayunex_speech` — Web Speech API STT/TTS (English, Indian English, Hindi, Hinglish) & optional `/api/stt` Whisper proxy.
+8. `ayunex_memory` — IndexedDB multi-tier memory, sparse TF-IDF cosine vectors, semantic search, knowledge graph.
+9. `ayunex_code` — Code generation/review routed to BYOK cloud LLMs or optional local `qwen2.5-coder:1.5b`.
+10. `ayunex_reasoning` — Analytical verification, DLP/OWASP LLM Top-10 security auditing, and prompt-injection defense.
+11. `ayunex_writer` — Technical documentation, summaries, mailto drafts, `.ics` calendar invites.
+
+## Open Standards & Interoperability
+- Open Agentic Web Manifest: `/agent-manifest.json` (`17` synced tool schemas)
+- A2A Agent Card: `/.well-known/agent.json` (`protocolVersion: 1.0`, `open-agentic-web/1.0`)
+- Agent Network Graph: `/agentic/ayunex_assistant.network.json`
+- Browser-Native Agent Runtime: `src/core/openAgentic.ts` + `src/core/autonomousEngine.ts` + `src/core/agents.ts`
+- MCP JSON-RPC 2.0 Client: `initialize`, `tools/list`, `tools/call` (Bearer auth, consent-gated)
+- WebMCP: `navigator.modelContext` registration when supported by browser
+- PWA + Offline Service Worker + IndexedDB persistence
+
+## Security Boundaries
+- Strict HTTP & meta Content-Security-Policy (no `'unsafe-eval'`; `'wasm-unsafe-eval'` strictly for client-side WASM OCR).
+- `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Permissions-Policy`.
+- DLP secret & PII redaction before outbound LLM prompts.
+- Prompt-injection heuristic & Base64 evasion scanner.
+- SSRF guard blocking metadata (`169.254.169.254`), CGNAT, IPv6 ULA/link-local, numeric/hex IPs, and unsafe redirects.
+- `sly_data` stripping on every cross-agent message and outbound request.
+- Isolated Blob Web Worker sandbox for third-party plugins (no DOM, cookie, or localStorage access).
+- Client-side PBKDF2 (`120k`) + AES-256-GCM encrypted vault.
+- SHA-256 hash-chained receipt ledger for verifiable execution history.

@@ -1,0 +1,48 @@
+{
+  "name": "AYUNEX — Open Agentic Cloud OS",
+  "description": "Open agentic web operating layer where AI agents discover, collaborate, execute workflows, and provide verifiable trust via SHA-256 receipts. Runs zero-install in any browser with 11 specialized agents, client-side WASM OCR, Hindi/English voice, semantic memory, isolated Web Worker plugins, and A2A/MCP/WebMCP interoperability.",
+  "url": "https://ayunex-open-agentic.vercel.app/",
+  "version": "5.0.0",
+  "protocolVersion": "1.0",
+  "openAgenticSpec": "open-agentic-web/1.0",
+  "license": "MIT",
+  "provider": {
+    "organization": "AYUNEX Open Source",
+    "url": "https://ayunex-open-agentic.vercel.app/"
+  },
+  "documentationUrl": "https://github.com/akshitmehta0305-coder/ayunex-open-agentic",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": true,
+    "parallelExecution": true,
+    "humanApprovalGates": true,
+    "offlinePwa": true,
+    "browserNativeExecution": true
+  },
+  "authentication": {
+    "schemes": ["none-guest-mode", "byok-client-side"],
+    "credentials": "Guest mode requires no credentials for deterministic tools, WASM OCR, voice, and autonomous DAG missions. Visitor BYOK API keys stay strictly in browser tab memory and are never persisted on AYUNEX servers."
+  },
+  "defaultInputModes": ["text/plain", "application/json", "image/*", "audio/*"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    { "id": "coordinate", "name": "Coordinator", "description": "DAG task decomposition, dynamic agent selection, parallel fan-out, and grounded synthesis.", "tags": ["orchestration", "open-agentic"] },
+    { "id": "plan", "name": "Planner", "description": "Ordered step planning with dependency graphs and prerequisite verification.", "tags": ["planning"] },
+    { "id": "research", "name": "Research", "description": "Grounded public search via Wikipedia, Google News RSS, Open-Meteo, and source synthesis.", "tags": ["research", "read-only"] },
+    { "id": "browser", "name": "Browser", "description": "SSRF-guarded cloud HTTP/DOM inspection and optional local Playwright MCP bridge.", "tags": ["browser", "mcp"] },
+    { "id": "vision", "name": "Vision", "description": "Client-side Canvas image metrics (luminance, contrast, sharpness, dominant palette) and multimodal vision LLM routing.", "tags": ["vision", "multimodal"] },
+    { "id": "ocr", "name": "OCR", "description": "Zero-install client-side WASM OCR via tesseract.js plus PDF/DOCX/XLSX/CSV text extraction (optional local bridge supported).", "tags": ["ocr", "wasm"] },
+    { "id": "speech", "name": "Speech", "description": "Web Speech API STT/TTS (English, Indian English, Hindi, Hinglish) and optional /api/stt Whisper proxy.", "tags": ["voice", "accessibility"] },
+    { "id": "memory", "name": "Memory", "description": "IndexedDB multi-tier memory, sparse TF-IDF vector embeddings, semantic search, and knowledge graph.", "tags": ["memory", "rag"] },
+    { "id": "code", "name": "Code", "description": "Code generation, review, static analysis, and smart routing to coding models (BYOK cloud or optional local qwen2.5-coder).", "tags": ["coding"] },
+    { "id": "reasoning", "name": "Reasoning", "description": "Analytical breakdown, DLP/OWASP LLM Top-10 security audits, prompt-injection detection, and grounding verification.", "tags": ["reasoning", "security"] },
+    { "id": "writer", "name": "Writer", "description": "Clear, structured technical documentation, briefs, emails, and .ics calendar invites.", "tags": ["writing"] }
+  ],
+  "discovery": {
+    "agentManifest": "/agent-manifest.json",
+    "agentNetwork": "/agentic/ayunex_assistant.network.json",
+    "llmsTxt": "/llms.txt",
+    "llmsFullTxt": "/llms-full.txt"
+  }
+}

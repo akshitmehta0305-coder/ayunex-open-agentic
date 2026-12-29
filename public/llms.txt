@@ -1,0 +1,18 @@
+# AYUNEX — Open Agentic Web Operating Layer
+
+> AYUNEX is an open agentic web operating layer where AI agents can discover, collaborate, execute workflows, and provide verifiable trust.
+
+Live Demo: https://ayunex-open-agentic.vercel.app  
+Source Code: https://github.com/akshitmehta0305-coder/ayunex-open-agentic
+
+## Discovery Endpoints
+- [Open Agentic Web Manifest](https://ayunex-open-agentic.vercel.app/agent-manifest.json): Network index, cloud-first router metadata, security posture, and JSON Schemas for all 17 live tools.
+- [A2A Agent Card](https://ayunex-open-agentic.vercel.app/.well-known/agent.json): 11-agent capability card (`protocolVersion: 1.0`, `open-agentic-web/1.0`).
+- [Agent Network Graph](https://ayunex-open-agentic.vercel.app/agentic/ayunex_assistant.network.json): Data-only agent network definition with `sly_data` stripping and trust baselines.
+- [Full Context](https://ayunex-open-agentic.vercel.app/llms-full.txt): Detailed capabilities, protocols, and zero-trust security boundaries.
+
+## Core Guarantees
+- Zero-install browser-native execution; works without login, EXE, or localhost.
+- Optional BYOK cloud routing plus optional local Ollama / Power Mode bridge (`http://127.0.0.1:47826/mcp`).
+- Explicit human approval gates for write/irreversible actions, MCP calls, and cross-site A2A peer calls.
+- Tamper-evident SHA-256 hash-chained execution receipts.

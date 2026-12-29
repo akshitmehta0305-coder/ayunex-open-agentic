@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+  
+  <defs>
+    <linearGradient id="gMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="bgGlow1" cx="15%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#07090F"/>
+  <rect width="1280" height="720" fill="url(#bgGlow1)"/>
+  <rect width="1280" height="720" fill="url(#bgGlow2)"/>
+  <text x="56" y="64" fill="#F1F5F9" font-size="30" font-weight="700" letter-spacing="-0.8">Autonomous Mission Planning DAG</text>
+  <text x="56" y="94" fill="#94A3B8" font-size="15">Example: "Find best laptops under 70000 and compare" — 4 wave-parallel stages</text>
+  <line x1="56" y1="112" x2="1224" y2="112" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  
+    <text x="155" y="158" text-anchor="middle" fill="#64748B" font-size="12" font-weight="700">WAVE 1 · CONTEXT</text>
+    <text x="475" y="158" text-anchor="middle" fill="#64748B" font-size="12" font-weight="700">WAVE 2 · PARALLEL AGENTS</text>
+    <text x="805" y="158" text-anchor="middle" fill="#64748B" font-size="12" font-weight="700">WAVE 3 · VERIFY</text>
+    <text x="1095" y="158" text-anchor="middle" fill="#64748B" font-size="12" font-weight="700">WAVE 4 · SYNTHESIS</text>
+    <g>
+    <rect x="56" y="200" width="200" height="110" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="74" y="234" fill="#F1F5F9" font-size="15" font-weight="700">t1 · Planner</text>
+    <rect x="172" y="210" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="208" y="224" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">DONE</text>
+    <text x="74" y="258" fill="#94A3B8" font-size="12.5">Timestamp & goal</text><text x="74" y="276" fill="#94A3B8" font-size="12.5">decomposition</text>
+  </g>
+    <g>
+    <rect x="56" y="355" width="200" height="110" rx="14" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="74" y="389" fill="#F1F5F9" font-size="15" font-weight="700">t2 · Memory</text>
+    <rect x="172" y="365" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="208" y="379" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">DONE</text>
+    <text x="74" y="413" fill="#94A3B8" font-size="12.5">TF-IDF recall from</text><text x="74" y="431" fill="#94A3B8" font-size="12.5">IndexedDB tiers</text>
+  </g>
+    <g>
+    <rect x="360" y="190" width="230" height="100" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="378" y="224" fill="#F1F5F9" font-size="15" font-weight="700">t3 · Research</text>
+    <rect x="506" y="200" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="542" y="214" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">DONE</text>
+    <text x="378" y="248" fill="#94A3B8" font-size="12.5">Wikipedia OpenSearch</text><text x="378" y="266" fill="#94A3B8" font-size="12.5">specs & context</text>
+  </g>
+    <g>
+    <rect x="360" y="315" width="230" height="100" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="378" y="349" fill="#F1F5F9" font-size="15" font-weight="700">t4 · News Agent</text>
+    <rect x="506" y="325" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="542" y="339" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">DONE</text>
+    <text x="378" y="373" fill="#94A3B8" font-size="12.5">Google News RSS</text><text x="378" y="391" fill="#94A3B8" font-size="12.5">latest candidates</text>
+  </g>
+    <g>
+    <rect x="360" y="440" width="230" height="100" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+    <text x="378" y="474" fill="#F1F5F9" font-size="15" font-weight="700">t6 · Browser (opt)</text>
+    <rect x="506" y="450" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="542" y="464" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">GUARDED</text>
+    <text x="378" y="498" fill="#94A3B8" font-size="12.5">SSRF-guarded HTTPS</text><text x="378" y="516" fill="#94A3B8" font-size="12.5">human gate check</text>
+  </g>
+    <g>
+    <rect x="690" y="290" width="230" height="130" rx="14" fill="#0D1E1E" stroke="#34D399" stroke-width="1.5"/>
+    <text x="708" y="324" fill="#F1F5F9" font-size="15" font-weight="700">t_verify · Verifier</text>
+    <rect x="836" y="300" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="872" y="314" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">VERIFIED</text>
+    <text x="708" y="348" fill="#94A3B8" font-size="12.5">Citation grounding</text><text x="708" y="366" fill="#94A3B8" font-size="12.5">DLP redaction check</text><text x="708" y="384" fill="#94A3B8" font-size="12.5">Confidence scoring</text>
+  </g>
+    <g>
+    <rect x="990" y="290" width="230" height="130" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="1008" y="324" fill="#F1F5F9" font-size="15" font-weight="700">t_synth · Writer</text>
+    <rect x="1136" y="300" width="72" height="20" rx="10" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.45)"/><text x="1172" y="314" text-anchor="middle" fill="#34D399" font-size="10" font-weight="600">COMPLETE</text>
+    <text x="1008" y="348" fill="#94A3B8" font-size="12.5">Structured comparison</text><text x="1008" y="366" fill="#94A3B8" font-size="12.5">report + Export JSON</text><text x="1008" y="384" fill="#94A3B8" font-size="12.5">Replayable checkpoint</text>
+  </g>
+    <line x1="256" y1="255" x2="354" y2="240" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="256" y1="255" x2="354" y2="365" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="256" y1="255" x2="354" y2="490" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+    <line x1="590" y1="240" x2="684" y2="335" stroke="#34D399" stroke-width="2" marker-end="url(#arrTeal)"/>
+    <line x1="590" y1="365" x2="684" y2="355" stroke="#34D399" stroke-width="2" marker-end="url(#arrTeal)"/>
+    <line x1="590" y1="490" x2="684" y2="375" stroke="#34D399" stroke-width="1.6" marker-end="url(#arrTeal)"/>
+    <line x1="256" y1="410" x2="684" y2="395" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrTeal)"/>
+    <line x1="920" y1="355" x2="984" y2="355" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="56" y="575" width="1164" height="58" rx="12" fill="rgba(52,211,153,0.08)" stroke="rgba(52,211,153,0.35)"/>
+    <text x="638" y="610" text-anchor="middle" fill="#D1FAE5" font-size="14" font-weight="600">Supports Pause / Resume / Cancel · 1-Click Replay Live · Export Auditable Timeline JSON (ayunex-mission-timeline/v1)</text>
+    
+  <text x="1224" y="696" text-anchor="end" fill="#64748B" font-size="12">AYUNEX Open Agentic Cloud OS · ayunex-open-agentic.vercel.app</text>
+</svg>

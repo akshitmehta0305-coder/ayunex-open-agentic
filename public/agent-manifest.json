@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "spec": "open-agentic-web/1.0",
+  "homepage": "https://ayunex-open-agentic.vercel.app",
+  "repository": "https://github.com/akshitmehta0305-coder/ayunex-open-agentic",
+  "networks": [
+    {
+      "name": "ayunex_open_agentic",
+      "front_man": "ayunex_coordinator",
+      "hocon": "/agentic/ayunex_assistant.network.json",
+      "agent_card": "/.well-known/agent.json",
+      "runtime": "browser-native",
+      "description": "11-agent browser-native Open Agentic Web operating layer with autonomous DAG planning, BYOK multi-provider routing, semantic memory, knowledge graph, sandboxed plugins, and SHA-256 trust receipts."
+    }
+  ],
+  "llm_router": {
+    "mode": "cloud-first-byok",
+    "cloud_endpoint": "https://ayunex-open-agentic.vercel.app/api/chat",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "llama3.2:1b",
+    "optional_local_runtime": true,
+    "publisher_funded": false,
+    "mock": false,
+    "supported_providers": [
+      "ollama",
+      "openai",
+      "gemini",
+      "groq",
+      "anthropic",
+      "openrouter",
+      "deepseek",
+      "mistral",
+      "nvidia",
+      "qwen",
+      "glm",
+      "moonshot",
+      "minimax",
+      "custom"
+    ]
+  },
+  "byok_router": "/agentic/llm",
+  "peer_policy": {
+    "mode": "consent-required",
+    "require_https": true,
+    "allow_loopback": true,
+    "allowed_peers": []
+  },
+  "security": {
+    "sly_data_stripped": true,
+    "dlp_redaction": true,
+    "prompt_injection_guard": true,
+    "ssrf_guard": true,
+    "receipt_hash_chain": "sha256",
+    "plugin_sandbox": "isolated-web-worker",
+    "vault_encryption": "PBKDF2-AES-256-GCM"
+  },
+  "actions": {
+    "agentTools": [
+      "echo_check",
+      "read_notes",
+      "save_note",
+      "memory_search",
+      "get_time_date",
+      "web_search",
+      "weather_lookup",
+      "news_headlines",
+      "http_fetch",
+      "image_analyze",
+      "pdf_extract",
+      "create_text_file",
+      "clipboard_write",
+      "clipboard_history",
+      "email_draft",
+      "calendar_ics",
+      "mcp_bridge_call"
+    ],
+    "definitions": [
+      {
+        "name": "echo_check",
+        "effect": "read",
+        "description": "Echo a short phrase to prove grounded browser runtime execution with a SHA-256 receipt.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "phrase": { "type": "string", "minLength": 1, "maxLength": 160 } },
+          "required": ["phrase"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "read_notes",
+        "effect": "read",
+        "description": "Read visitor notes stored locally in IndexedDB.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "limit": { "type": "integer", "minimum": 1, "maximum": 50 } },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "save_note",
+        "effect": "write",
+        "irreversible": true,
+        "description": "Save a note to IndexedDB after explicit human confirmation.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "text": { "type": "string", "minLength": 1, "maxLength": 1000 } },
+          "required": ["text"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "memory_search",
+        "effect": "read",
+        "description": "Semantic TF-IDF cosine search across local IndexedDB memory tiers.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "query": { "type": "string", "minLength": 1, "maxLength": 200 },
+            "limit": { "type": "integer", "minimum": 1, "maximum": 20 }
+          },
+          "required": ["query"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "get_time_date",
+        "effect": "read",
+        "description": "Return browser local date, time, weekday, ISO timestamp, and timezone.",
+        "input_schema": { "type": "object", "properties": {}, "additionalProperties": false }
+      },
+      {
+        "name": "web_search",
+        "effect": "network",
+        "description": "Live public search using Wikipedia OpenSearch API with grounded citations.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "query": { "type": "string", "minLength": 1, "maxLength": 200 } },
+          "required": ["query"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "weather_lookup",
+        "effect": "network",
+        "description": "Fetch current live weather via Open-Meteo geocoding and forecast APIs.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "city": { "type": "string", "minLength": 1, "maxLength": 120 } },
+          "required": ["city"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "news_headlines",
+        "effect": "network",
+        "description": "Fetch live Google News RSS headlines via SSRF-safe /api/search?mode=news.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "topic": { "type": "string", "maxLength": 120 } },
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "http_fetch",
+        "effect": "network",
+        "description": "Perform an SSRF-guarded HTTPS GET request blocking private/metadata IPs.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "url": { "type": "string", "minLength": 8, "maxLength": 2048 } },
+          "required": ["url"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "image_analyze",
+        "effect": "read",
+        "description": "Compute client-side Canvas image dimensions, luminance, contrast, sharpness, and palette.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "dataUrl": { "type": "string" } },
+          "required": ["dataUrl"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "pdf_extract",
+        "effect": "read",
+        "description": "Extract readable text client-side from TXT, MD, JSON, CSV, HTML, PDF, DOCX, or XLSX files.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "name": { "type": "string" }, "text": { "type": "string" } },
+          "required": ["name"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "create_text_file",
+        "effect": "write",
+        "description": "Create a sanitized TXT/MD/JSON/CSV file download locally in the browser.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "fileName": { "type": "string" }, "content": { "type": "string" } },
+          "required": ["fileName", "content"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clipboard_write",
+        "effect": "write",
+        "description": "Write text to the browser clipboard and record it in session history.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "text": { "type": "string" } },
+          "required": ["text"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "clipboard_history",
+        "effect": "read",
+        "description": "List recent session clipboard entries.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "limit": { "type": "integer", "minimum": 1, "maximum": 50 } },
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "email_draft",
+        "effect": "read",
+        "description": "Build a safe mailto: draft URI without sending automatically.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "to": { "type": "string" }, "subject": { "type": "string" }, "body": { "type": "string" } },
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "calendar_ics",
+        "effect": "read",
+        "description": "Generate an RFC 5545 .ics calendar event file.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "title": { "type": "string" }, "startIso": { "type": "string" }, "durationMinutes": { "type": "number" } },
+          "required": ["title"],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "mcp_bridge_call",
+        "effect": "network",
+        "irreversible": true,
+        "description": "Invoke optional loopback Desktop Power Mode MCP server with Bearer auth and human approval.",
+        "input_schema": {
+          "type": "object",
+          "properties": { "endpointUrl": { "type": "string" }, "method": { "type": "string" }, "params": { "type": "object" } },
+          "required": ["endpointUrl", "method"],
+          "additionalProperties": false
+        }
+      }
+    ]
+  }
+}
